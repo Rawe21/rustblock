@@ -1,0 +1,11 @@
+pub mod connect;
+pub mod dsl;
+pub mod export;
+pub mod gates;
+pub mod import;
+pub mod mcp;
+pub mod model;
+pub mod paint;
+pub mod raster;
+pub mod solver;
+pub mod editor;

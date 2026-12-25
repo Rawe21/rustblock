@@ -1,0 +1,6 @@
+/target/
+/.superpowers/
+/examples/out/
+*.bak
+
+/tools/__pycache__/

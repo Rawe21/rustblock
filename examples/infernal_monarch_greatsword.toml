@@ -1,0 +1,129 @@
+id = "infernal_monarch_greatsword"
+namespace = "rustblock"
+archetype = "greatsword"
+resolution = 64
+grip_anchor = [8.0, 1.6, 8.0]
+
+[[parts]]
+kind = "bevel_diamond"
+name = "ember_pommel"
+group = "hilt"
+material = "solar_magma"
+center = [8.0, -3.5, 8.0]
+size = [1.65, 1.65, 1.65]
+angle_deg = 45.0
+axis = "x"
+emissive = true
+
+[[parts]]
+kind = "box"
+name = "pommel_crown"
+group = "hilt"
+material = "royal_gold"
+from = [7.32, -2.7, 7.32]
+to = [8.68, -1.9, 8.68]
+
+[[parts]]
+kind = "shaft"
+name = "crimson_grip"
+group = "hilt"
+material = "crimson_blood"
+from_y = -1.9
+to_y = 5.0
+width = 1.08
+depth = 1.08
+wrap_stripes = 5
+
+[[parts]]
+kind = "swept_horn"
+name = "dragon_crossguard"
+group = "dragon_wings"
+material = "royal_gold"
+origin_y = 5.4
+z_start_offset = 0.7
+span = 4.8
+thickness = 1.24
+height = 1.65
+sweep_deg = 22.5
+mirror_z = true
+
+[[parts]]
+kind = "tapered_blade"
+name = "forged_greatsword_spine"
+group = "blade"
+material = "dark_forged_steel"
+from_y = 5.6
+to_y = 29.8
+base_width = 3.2
+tip_width = 0.70
+thickness = 0.92
+segments = 4
+sharp_edge = true
+
+[[parts]]
+kind = "cutout_sheet"
+name = "serrated_monarch_edge"
+group = "blade"
+material = "dark_forged_steel"
+shape = "blade_edge"
+x = 8.0
+y_range = [5.8, 29.4]
+z_range = [4.9, 11.1]
+
+[[parts]]
+kind = "caged_core"
+name = "molten_furnace_cage"
+group = "blade"
+cage_material = "royal_gold"
+core_anim_slot = "2"
+from = [7.46, 6.2, 6.75]
+to = [8.54, 21.6, 9.25]
+clearance = 0.24
+window_bars = 3
+
+[[parts]]
+kind = "surface_decal"
+name = "royal_sun_crest"
+group = "hilt"
+material = "royal_gold"
+face = "west"
+host_x = 7.33
+y_range = [4.4, 6.5]
+z_range = [6.8, 9.2]
+layer = 1
+mirror_x = true
+
+[[parts]]
+kind = "cutout_sheet"
+name = "solar_flame_mantle"
+group = "flame_aura"
+anim_slot = "1"
+x = 8.06
+y_range = [5.8, 30.6]
+z_range = [3.4, 12.6]
+
+[[anim_layers]]
+slot = "1"
+kind = "flame"
+palette = "solar_magma"
+frames = 20
+frametime = 1
+emissive = true
+
+[[anim_layers]]
+slot = "2"
+kind = "magma_flow"
+palette = "solar_magma"
+frames = 20
+frametime = 1
+emissive = true
+
+[[stages]]
+name = "awakened"
+[[stages.transforms]]
+group = "dragon_wings"
+flare_deg = 22.5
+translate = [0.0, 0.55, 0.0]
+[[stages.transforms]]
+group = "flame_aura"
+translate = [0.0, 1.1, 0.0]

@@ -1,0 +1,144 @@
+id = "sovereign_spear_v2"
+namespace = "rustblock"
+archetype = "spear"
+resolution = 64
+grip_anchor = [8.0, 2.0, 8.0]
+
+[[parts]]
+kind = "bevel_diamond"
+name = "pommel_spike"
+group = "shaft"
+material = "royal_gold"
+center = [8.0, -13.2, 8.0]
+size = [1.5, 2.1, 1.5]
+angle_deg = 45.0
+axis = "x"
+
+[[parts]]
+kind = "shaft"
+name = "lower_iron_shaft"
+group = "shaft"
+material = "dark_forged_steel"
+from_y = -12.4
+to_y = -1.5
+width = 0.95
+depth = 0.95
+
+[[parts]]
+kind = "shaft"
+name = "royal_leather_grip"
+group = "shaft"
+material = "obsidian_leather"
+from_y = -1.5
+to_y = 6.5
+width = 1.08
+depth = 1.08
+wrap_stripes = 6
+
+[[parts]]
+kind = "box"
+name = "grip_ring_low"
+group = "shaft"
+material = "royal_gold"
+from = [7.38, -1.8, 7.38]
+to = [8.62, -1.1, 8.62]
+
+[[parts]]
+kind = "box"
+name = "grip_ring_high"
+group = "shaft"
+material = "royal_gold"
+from = [7.38, 6.3, 7.38]
+to = [8.62, 7.0, 8.62]
+
+[[parts]]
+kind = "shaft"
+name = "upper_shaft"
+group = "shaft"
+material = "dark_forged_steel"
+from_y = 6.8
+to_y = 13.8
+width = 0.98
+depth = 0.98
+
+[[parts]]
+kind = "swept_horn"
+name = "halberd_guard"
+group = "halberd_wings"
+material = "royal_gold"
+origin_y = 14.4
+z_start_offset = 0.65
+span = 3.8
+thickness = 1.16
+height = 1.5
+sweep_deg = 22.5
+mirror_z = true
+
+[[parts]]
+kind = "caged_core"
+name = "aether_socket"
+group = "head"
+cage_material = "royal_gold"
+core_anim_slot = "2"
+from = [7.35, 13.4, 6.9]
+to = [8.65, 16.8, 9.1]
+clearance = 0.24
+window_bars = 2
+
+[[parts]]
+kind = "cutout_sheet"
+name = "crescent_flukes"
+group = "halberd_wings"
+material = "silver_steel"
+shape = "halberd_wing"
+x = 8.0
+y_range = [13.2, 24.5]
+z_range = [3.6, 12.4]
+
+[[parts]]
+kind = "tapered_blade"
+name = "spearhead_blade"
+group = "head"
+material = "silver_steel"
+from_y = 16.2
+to_y = 29.8
+base_width = 3.1
+tip_width = 0.55
+thickness = 0.88
+segments = 4
+sharp_edge = true
+
+[[parts]]
+kind = "cutout_sheet"
+name = "storm_lightning_aura"
+group = "aura"
+anim_slot = "1"
+x = 8.06
+y_range = [13.5, 30.5]
+z_range = [3.0, 13.0]
+
+[[anim_layers]]
+slot = "1"
+kind = "lightning"
+palette = "aether_cyan"
+frames = 20
+frametime = 1
+emissive = true
+
+[[anim_layers]]
+slot = "2"
+kind = "pulse_gem"
+palette = "aether_cyan"
+frames = 20
+frametime = 1
+emissive = true
+
+[[stages]]
+name = "awakened"
+[[stages.transforms]]
+group = "halberd_wings"
+flare_deg = 22.5
+translate = [0.0, 0.45, 0.0]
+[[stages.transforms]]
+group = "aura"
+translate = [0.0, 0.9, 0.0]

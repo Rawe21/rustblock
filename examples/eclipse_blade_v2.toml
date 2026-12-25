@@ -1,0 +1,161 @@
+id = "eclipse_blade_v2"
+namespace = "rustblock"
+archetype = "greatsword"
+resolution = 64
+grip_anchor = [8.0, 1.5, 8.0]
+
+[[parts]]
+kind = "bevel_diamond"
+name = "eclipse_pommel"
+group = "hilt"
+material = "void_amethyst"
+center = [8.0, -3.4, 8.0]
+size = [1.65, 1.65, 1.65]
+angle_deg = 45.0
+axis = "x"
+emissive = true
+
+[[parts]]
+kind = "box"
+name = "pommel_collar"
+group = "hilt"
+material = "royal_gold"
+from = [7.35, -2.6, 7.35]
+to = [8.65, -1.8, 8.65]
+
+[[parts]]
+kind = "shaft"
+name = "obsidian_grip"
+group = "hilt"
+material = "obsidian_leather"
+from_y = -1.8
+to_y = 5.0
+width = 1.06
+depth = 1.06
+wrap_stripes = 5
+
+[[parts]]
+kind = "box"
+name = "guard_hub"
+group = "hilt"
+material = "royal_gold"
+from = [7.32, 4.7, 6.8]
+to = [8.68, 6.3, 9.2]
+
+[[parts]]
+kind = "box"
+name = "guard_wing_north"
+group = "wing_north"
+material = "royal_gold"
+from = [7.42, 4.85, 2.7]
+to = [8.58, 6.1, 7.0]
+
+[[parts]]
+kind = "box"
+name = "guard_wing_south"
+group = "wing_south"
+material = "royal_gold"
+from = [7.44, 4.85, 9.0]
+to = [8.56, 6.1, 13.3]
+
+[[parts]]
+kind = "surface_decal"
+name = "guard_gold_crest"
+group = "hilt"
+material = "void_amethyst"
+face = "west"
+host_x = 7.30
+y_range = [4.6, 6.3]
+z_range = [7.0, 9.0]
+layer = 1
+mirror_x = true
+emissive = true
+
+[[parts]]
+kind = "tapered_blade"
+name = "twin_eclipse_fangs"
+group = "blade"
+material = "dark_forged_steel"
+from_y = 6.0
+to_y = 29.6
+base_width = 4.2
+tip_width = 0.85
+thickness = 0.90
+segments = 4
+sharp_edge = true
+split_gap = 1.35
+
+[[parts]]
+kind = "cutout_sheet"
+name = "twin_fang_razor_edge"
+group = "blade"
+material = "silver_steel"
+shape = "twin_fang"
+x = 8.0
+y_range = [6.0, 29.2]
+z_range = [5.1, 10.9]
+
+[[parts]]
+kind = "caged_core"
+name = "void_singularity_channel"
+group = "void_core"
+cage_material = "dark_forged_steel"
+core_anim_slot = "2"
+from = [7.44, 6.2, 7.22]
+to = [8.56, 22.8, 8.78]
+clearance = 0.24
+window_bars = 4
+
+[[parts]]
+kind = "cutout_sheet"
+name = "void_ember_aura"
+group = "aura"
+anim_slot = "1"
+x = 8.05
+y_range = [5.8, 30.2]
+z_range = [3.6, 12.4]
+
+[[anim_layers]]
+slot = "1"
+kind = "void_embers"
+palette = "void_amethyst"
+frames = 20
+frametime = 1
+emissive = true
+
+[[anim_layers]]
+slot = "2"
+kind = "magma_flow"
+palette = "void_amethyst"
+frames = 20
+frametime = 1
+emissive = true
+
+[[stages]]
+name = "charging"
+[[stages.transforms]]
+group = "wing_north"
+axis = "x"
+rotate_deg = 22.5
+pivot = [8.0, 5.4, 7.0]
+[[stages.transforms]]
+group = "wing_south"
+axis = "x"
+rotate_deg = -22.5
+pivot = [8.0, 5.4, 9.0]
+
+[[stages]]
+name = "awakened"
+[[stages.transforms]]
+group = "wing_north"
+axis = "x"
+rotate_deg = 45.0
+pivot = [8.0, 5.4, 7.0]
+[[stages.transforms]]
+group = "wing_south"
+axis = "x"
+rotate_deg = -45.0
+pivot = [8.0, 5.4, 9.0]
+[[stages.transforms]]
+group = "void_core"
+translate = [0.0, 0.8, 0.0]
