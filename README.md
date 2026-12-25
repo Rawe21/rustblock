@@ -6,6 +6,8 @@
 
 A pure-Rust, zero-GPU headless Blockbench-style 3D modeling, pixel-art texturing, animation, and validation engine for Minecraft Java Edition items and weapons — built for AI agents (via MCP) and CLI workflows.
 
+> **Trailer:** [Watch on YouTube](https://www.youtube.com/watch?v=XIHCVMgAHIQ)
+
 ## Features
 
 - **Headless Cube & Cutout Studio (`rustblock_edit`):** Persistent `.rustblock` projects with undo history (`24` transactions), named snapshots, custom-pivot angled parts (`0°, ±22.5°, ±45°`), paired zero-thickness alpha-cutout planes (`cutout_pair`, `attach_decal`, `paint_mask` with anti-jag cleanup), and `extrude`.
